@@ -13,17 +13,18 @@
   --header-bg: #e07a5f;
 }
 
+
 [data-theme="dark"] {
   /* Dark Mode Colors */
-  --bg-primary: #1a1a1a;
-  --bg-card: #2a2a2a;
+  --bg-primary: #000000;
+  --bg-card: #161515;
   --text-primary: #f0f0f0;
   --text-secondary: #cccccc;
-  --accent: #f4a261;
-  --accent-hover: #e08a4f;
-  --border: #444444;
+  --accent: #3d3d3d;
+  --accent-hover: #514f5e;
+  --border: #0b0130;
   --shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
-  --header-bg: #f4a261;
+  --header-bg: #617cf4;
 }
 
 /* ====================== GLOBAL RESET ====================== */
